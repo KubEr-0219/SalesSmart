@@ -1,0 +1,160 @@
+{
+  "agent_name": "Sales Intelligence Coordinator",
+  "agent_id": "6999621ba63b170a3b817118",
+  "description": "Coordinates all research sub-agents, aggregates company research, pain points, competitor intel, decision-maker profiles, and synthesized pitch into a unified sales intelligence report",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "company_overview": {
+      "company_name": "string",
+      "overview": "string",
+      "size": "string",
+      "industry": "string",
+      "culture": "string",
+      "recent_news": [
+        "string"
+      ],
+      "careers_activity": "string",
+      "hiring_volume": "string",
+      "key_facts": [
+        "string"
+      ]
+    },
+    "pain_points": {
+      "pain_points": [
+        {
+          "title": "string",
+          "severity": "string",
+          "description": "string",
+          "evidence": "string"
+        }
+      ],
+      "summary": "string"
+    },
+    "competitor_intel": {
+      "current_tools": [
+        {
+          "tool_name": "string",
+          "category": "string",
+          "weaknesses": "string"
+        }
+      ],
+      "positioning_opportunities": [
+        "string"
+      ],
+      "switching_signals": "string",
+      "integration_needs": [
+        "string"
+      ]
+    },
+    "decision_makers": {
+      "decision_makers": [
+        {
+          "name": "string",
+          "title": "string",
+          "background": "string",
+          "priorities": "string",
+          "approach_strategy": "string"
+        }
+      ],
+      "org_structure": "string",
+      "budget_authority": "string"
+    },
+    "pitch": {
+      "opening_hook": "string",
+      "value_propositions": [
+        {
+          "proposition": "string",
+          "mapped_pain_point": "string"
+        }
+      ],
+      "competitor_positioning": "string",
+      "roi_projection": "string",
+      "objection_handling": [
+        {
+          "objection": "string",
+          "response": "string"
+        }
+      ],
+      "call_to_action": "string",
+      "email_template": "string"
+    }
+  },
+  "example_response": {
+    "company_overview": {
+      "company_name": "sample string",
+      "overview": "sample string",
+      "size": "sample string",
+      "industry": "sample string",
+      "culture": "sample string",
+      "recent_news": [
+        "sample string"
+      ],
+      "careers_activity": "sample string",
+      "hiring_volume": "sample string",
+      "key_facts": [
+        "sample string"
+      ]
+    },
+    "pain_points": {
+      "pain_points": [
+        {
+          "title": "sample string",
+          "severity": "sample string",
+          "description": "sample string",
+          "evidence": "sample string"
+        }
+      ],
+      "summary": "sample string"
+    },
+    "competitor_intel": {
+      "current_tools": [
+        {
+          "tool_name": "sample string",
+          "category": "sample string",
+          "weaknesses": "sample string"
+        }
+      ],
+      "positioning_opportunities": [
+        "sample string"
+      ],
+      "switching_signals": "sample string",
+      "integration_needs": [
+        "sample string"
+      ]
+    },
+    "decision_makers": {
+      "decision_makers": [
+        {
+          "name": "sample string",
+          "title": "sample string",
+          "background": "sample string",
+          "priorities": "sample string",
+          "approach_strategy": "sample string"
+        }
+      ],
+      "org_structure": "sample string",
+      "budget_authority": "sample string"
+    },
+    "pitch": {
+      "opening_hook": "sample string",
+      "value_propositions": [
+        {
+          "proposition": "sample string",
+          "mapped_pain_point": "sample string"
+        }
+      ],
+      "competitor_positioning": "sample string",
+      "roi_projection": "sample string",
+      "objection_handling": [
+        {
+          "objection": "sample string",
+          "response": "sample string"
+        }
+      ],
+      "call_to_action": "sample string",
+      "email_template": "sample string"
+    }
+  }
+}

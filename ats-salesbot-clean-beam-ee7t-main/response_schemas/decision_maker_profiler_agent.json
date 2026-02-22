@@ -1,0 +1,39 @@
+{
+  "agent_name": "Decision Maker Profiler Agent",
+  "agent_id": "699961fca4f57aa46126cc21",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "company_name": { "type": "string" },
+          "decision_makers": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": { "type": "string" },
+                "title": { "type": "string" },
+                "background": { "type": "string" },
+                "priorities": { "type": "string" },
+                "approach_strategy": { "type": "string" }
+              },
+              "required": ["name", "title", "background", "priorities", "approach_strategy"],
+              "additionalProperties": false
+            }
+          },
+          "org_structure": { "type": "string" },
+          "budget_authority": { "type": "string" }
+        },
+        "required": ["company_name", "decision_makers", "org_structure", "budget_authority"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

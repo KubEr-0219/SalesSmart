@@ -1,0 +1,38 @@
+{
+  "agent_name": "Competitor & Market Intel Agent",
+  "agent_id": "699961fc72a2e3b0eaab9787",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "company_name": { "type": "string" },
+          "current_tools": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "tool_name": { "type": "string" },
+                "category": { "type": "string" },
+                "weaknesses": { "type": "string" }
+              },
+              "required": ["tool_name", "category", "weaknesses"],
+              "additionalProperties": false
+            }
+          },
+          "positioning_opportunities": { "type": "array", "items": { "type": "string" } },
+          "switching_signals": { "type": "string" },
+          "integration_needs": { "type": "array", "items": { "type": "string" } }
+        },
+        "required": ["company_name", "current_tools", "positioning_opportunities", "switching_signals", "integration_needs"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

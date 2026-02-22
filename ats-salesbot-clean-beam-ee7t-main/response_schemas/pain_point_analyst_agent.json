@@ -1,0 +1,37 @@
+{
+  "agent_name": "Pain Point Analyst Agent",
+  "agent_id": "699961fca63b170a3b81710b",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "company_name": { "type": "string" },
+          "pain_points": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": { "type": "string" },
+                "severity": { "type": "string" },
+                "description": { "type": "string" },
+                "evidence": { "type": "string" }
+              },
+              "required": ["title", "severity", "description", "evidence"],
+              "additionalProperties": false
+            }
+          },
+          "summary": { "type": "string" }
+        },
+        "required": ["company_name", "pain_points", "summary"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

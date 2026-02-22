@@ -1,0 +1,30 @@
+{
+  "agent_name": "Company Research Agent",
+  "agent_id": "699961fc0ab3a50ca24854be",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "company_name": { "type": "string" },
+          "overview": { "type": "string" },
+          "size": { "type": "string" },
+          "industry": { "type": "string" },
+          "culture": { "type": "string" },
+          "recent_news": { "type": "array", "items": { "type": "string" } },
+          "careers_activity": { "type": "string" },
+          "hiring_volume": { "type": "string" },
+          "key_facts": { "type": "array", "items": { "type": "string" } }
+        },
+        "required": ["company_name", "overview", "size", "industry", "culture", "recent_news", "careers_activity", "hiring_volume", "key_facts"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

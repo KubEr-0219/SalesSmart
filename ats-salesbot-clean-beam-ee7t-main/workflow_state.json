@@ -1,0 +1,28 @@
+{
+  "manager": {
+    "name": "Sales Intelligence Coordinator",
+    "agent_id": "6999621ba63b170a3b817118"
+  },
+  "sub_agents": [
+    {
+      "name": "Company Research Agent",
+      "agent_id": "699961fc0ab3a50ca24854be"
+    },
+    {
+      "name": "Pain Point Analyst Agent",
+      "agent_id": "699961fca63b170a3b81710b"
+    },
+    {
+      "name": "Competitor & Market Intel Agent",
+      "agent_id": "699961fc72a2e3b0eaab9787"
+    },
+    {
+      "name": "Decision Maker Profiler Agent",
+      "agent_id": "699961fca4f57aa46126cc21"
+    },
+    {
+      "name": "Pitch Strategist Agent",
+      "agent_id": "699961fd0ab3a50ca24854c2"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "agent_name": "Pitch Strategist Agent",
+  "agent_id": "699961fd0ab3a50ca24854c2",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "opening_hook": { "type": "string" },
+          "value_propositions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "proposition": { "type": "string" },
+                "mapped_pain_point": { "type": "string" }
+              },
+              "required": ["proposition", "mapped_pain_point"],
+              "additionalProperties": false
+            }
+          },
+          "competitor_positioning": { "type": "string" },
+          "roi_projection": { "type": "string" },
+          "objection_handling": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "objection": { "type": "string" },
+                "response": { "type": "string" }
+              },
+              "required": ["objection", "response"],
+              "additionalProperties": false
+            }
+          },
+          "call_to_action": { "type": "string" },
+          "email_template": { "type": "string" }
+        },
+        "required": ["opening_hook", "value_propositions", "competitor_positioning", "roi_projection", "objection_handling", "call_to_action", "email_template"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

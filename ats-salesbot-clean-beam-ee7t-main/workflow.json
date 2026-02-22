@@ -1,0 +1,61 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Prospect Company Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Sales Intelligence Coordinator",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "company_research_agent",
+      "type": "Agent",
+      "label": "Company Research Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "pain_point_agent",
+      "type": "Agent",
+      "label": "Pain Point Analyst Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "competitor_agent",
+      "type": "Agent",
+      "label": "Competitor & Market Intel Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "decision_maker_agent",
+      "type": "Agent",
+      "label": "Decision Maker Profiler Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "pitch_agent",
+      "type": "Agent",
+      "label": "Pitch Strategist Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Intelligence Report Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "manager_agent" },
+    { "source": "manager_agent", "target": "company_research_agent" },
+    { "source": "manager_agent", "target": "pain_point_agent" },
+    { "source": "manager_agent", "target": "competitor_agent" },
+    { "source": "manager_agent", "target": "decision_maker_agent" },
+    { "source": "manager_agent", "target": "pitch_agent" },
+    { "source": "manager_agent", "target": "output_node" }
+  ]
+}
